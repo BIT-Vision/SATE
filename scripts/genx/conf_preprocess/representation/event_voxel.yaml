@@ -1,0 +1,3 @@
+name: "event_voxel"
+nbins: 5
+count_cutoff: 32
