@@ -1,6 +1,6 @@
 # Rethinking Scale-Aware Temporal Encoding for Event-based Object Detection
 
-This is the implementation of Rethinking Scale-Aware Temporal Encoding for Event-based Object Detection.
+This is the implementation of Rethinking Scale-Aware Temporal Encoding for Event-based Object Detection (NeurIPS 2025).
 
 ## Conda Installation
 Step1: Same as [RVT](https://github.com/uzh-rpg/RVT)
@@ -94,4 +94,5 @@ batch_size.eval=8 model.postprocess.confidence_threshold=0.001
 - [RVT](https://github.com/uzh-rpg/RVT) for the RVT architecture implementation in Pytorch
 - [YOLOX](https://github.com/Megvii-BaseDetection/YOLOX) and [YOLOv6](https://github.com/meituan/YOLOv6) for the detection PAFPN and head.
 - [DCNv2](https://github.com/msracver/Deformable-ConvNets) for the Deformable Convolution.
+
 - [SE](https://github.com/hujie-frank/SENet) for the SE block.
