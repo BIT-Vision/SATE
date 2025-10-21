@@ -1,0 +1,16 @@
+defaults:
+  - general
+  - dataset: gen1
+  - model: SATE #rnndet
+  - _self_
+
+checkpoint: ???
+use_test_set: True #False
+hardware:
+  num_workers:
+    eval: 4
+  gpus: 0 # GPU idx (multi-gpu not supported for validation)
+batch_size:
+  eval: 8
+training:
+  precision: 16
